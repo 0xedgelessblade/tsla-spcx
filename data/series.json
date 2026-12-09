@@ -2,7 +2,7 @@
   "source": "Yahoo Finance",
   "price": "daily adjusted close",
   "listing": "2026-06-12",
-  "generated_at": "2026-12-09T06:04:37Z",
+  "generated_at": "2026-12-09T21:20:50Z",
   "rows": [
     {
       "date": "2026-06-12",
@@ -1615,6 +1615,19 @@
       "ma20": 0.105814,
       "ratio": 2.698883,
       "ratio_index": 106.878219
+    },
+    {
+      "date": "2026-12-09",
+      "tsla": 349.02,
+      "spcx": 137.98,
+      "tsla_pct": -4.29943,
+      "spcx_pct": 2.109073,
+      "daily": -6.408504,
+      "cumulative": -7.150828,
+      "ma5": -3.567384,
+      "ma20": -0.201595,
+      "ratio": 2.529497,
+      "ratio_index": 100.170397
     }
   ]
 }
